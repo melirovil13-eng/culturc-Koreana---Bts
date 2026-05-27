@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BTS: Corea al Mundo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header>
+
+    <a href="#inicio" class="skip-link">Saltar al contenido</a>
+
+    <div class="logo">
+        <img src="imagenes/logobts.png" alt="Logo oficial de BTS">
+    </div>
+
+     <div class="menu-icon" onclick="toggleMenu()">
+ ☰
+</div>
+
+    <nav>
+    <ul>
+        <li>
+            <a href="#inicio"
+               data-es="Inicio"
+               data-en="Home">
+               Inicio
+            </a>
+        </li>
+
+        <li>
+            <a href="#cultura"
+               data-es="BTS y su cultura"
+               data-en="BTS and Korean Culture">
+               BTS y su cultura
+            </a>
+        </li>
+
+        <li>
+            <a href="#impacto"
+               data-es="Impacto Global"
+               data-en="Global Impact">
+               Impacto Global
+            </a>
+        </li>
+
+        <li>
+            <a href="#turismo"
+               data-es="Turismo Cultural"
+               data-en="Cultural Tourism">
+               Turismo Cultural
+            </a>
+        </li>
+
+        <li>
+            <a href="#sobre"
+               data-es="Sobre BTS"
+               data-en="About BTS">
+               Sobre BTS
+            </a>
+        </li>
+    </ul>
+</nav>
+
+  <div class="idiomas">
+    <select id="idioma">
+        <option value="es">Español</option>
+        <option value="en">English</option>
+    </select>
+</div>
+
+</header>
+
+<main>
+
+<!-- MENSAJE DINAMICO -->
+
+<section class="mensaje-bienvenida">
+
+    <h2 id="saludo"></h2>
+
+    <p>
+        Bienvenido al sitio web sobre BTS y su impacto cultural global.
+    </p>
+
+</section>
+
+</section>
+<!-- SECCIÓN 1 -->
+<section id="inicio" class="contenido">
+    <div class="contenedor">
+
+       <div class="texto">
+
+    <h1
+        data-es="BTS COMO FENÓMENO CULTURAL GLOBAL"
+        data-en="BTS AS A GLOBAL CULTURAL PHENOMENON">
+        BTS COMO FENÓMENO CULTURAL GLOBAL
+    </h1>
+
+    <h2
+        data-es="Se ha convertido en uno de los fenómenos culturales más importantes del siglo XXI. A través de su música, mensajes sociales y conexión con millones de fans alrededor del mundo, el grupo ha logrado expandir la cultura coreana a nivel global."
+        data-en="It has become one of the most important cultural phenomena of the 21st century. Through their music, social messages, and connection with millions of fans around the world, the group has succeeded in spreading Korean culture globally.">
+        Se ha convertido en uno de los fenómenos culturales más importantes
+        del siglo XXI. A través de su música, mensajes sociales y conexión con
+        millones de fans alrededor del mundo, el grupo ha logrado expandir la
+        cultura coreana a nivel global.
+    </h2>
+
+</div>
+
+            <a href="#quienes" class="boton">Leer más</a>
+        </div>
+
+        <div class="imagen">
+            <img src="imagenes/bts.jpg" alt="Integrantes del grupo BTS">
+        </div>
+
+    </div>
+</section>
+
+<!-- SLIDER BTS -->
+
+<section class="slider-section">
+
+    <h2>GALERÍA BTS</h2>
+
+    <div class="slider">
+
+        <button class="prev" onclick="cambiarSlide(-1)">
+            ❮
+        </button>
+
+        <div class="slides">
+
+            <img src="imagenes/slide1.jpg" class="slide active">
+
+            <img src="imagenes/slide2.jpg" class="slide">
+
+            <img src="imagenes/slide3.jpg" class="slide">
+
+        </div>
+
+        <button class="next" onclick="cambiarSlide(1)">
+            ❯
+        </button>
+
+    </div>
+
+</section>
+
+<!-- SECCIÓN 2 -->
+<section id="quienes" class="contenido2 animado">
+
+    <h2
+    data-es="¿QUIÉNES SON BTS?"
+    data-en="WHO ARE BTS?">
+    ¿QUIÉNES SON BTS?
+</h2>
+
+<h3
+    data-es="BTS es un grupo surcoreano formado en 2013 compuesto por siete integrantes: RM, Jin, Suga, J-Hope, Jimin, V y Jungkook. Su música combina géneros como pop, hip-hop y R&B, y transmite mensajes sobre juventud, crecimiento personal y problemas sociales. El grupo ha tenido un impacto cultural enorme tanto en Corea del Sur como en el resto del mundo, ayudando a expandir la llamada 'ola coreana' o Hallyu, influyendo en la música, el turismo, la moda y la cultura global."
+    data-en="BTS is a South Korean group formed in 2013 and composed of seven members: RM, Jin, Suga, J-Hope, Jimin, V, and Jungkook. Their music combines genres such as pop, hip-hop, and R&B, and conveys messages about youth, personal growth, and social issues. The group has had a significant cultural impact both in South Korea and around the world, helping to expand the so-called 'Korean Wave' or Hallyu, influencing music, tourism, fashion, and global culture.">
+    BTS es un grupo surcoreano formado en 2013 compuesto por siete integrantes:
+    RM, Jin, Suga, J-Hope, Jimin, V y Jungkook.
+    Su música combina géneros como pop, hip-hop y R&B, y transmite
+    mensajes sobre juventud, crecimiento personal y problemas sociales.
+    El grupo ha tenido un impacto cultural enorme tanto en Corea del Sur
+    como en el resto del mundo, ayudando a expandir la llamada
+    "ola coreana" o Hallyu, influyendo en la música, el turismo,
+    la moda y la cultura global.
+</h3>
+
+    <div class="imagen2">
+        <img src="imagenes/btsgrupo.jpg" alt="Foto grupal de BTS">
+    </div>
+
+    <a href="#cultura" class="boton">Ver más</a>
+
+</section>
+
+<!-- SECCIÓN CULTURA -->
+<section id="cultura" class="cultura animado">
+
+    <div class="contenedor-cultura">
+
+        <h2
+            data-es="BTS Y LA CULTURA COREANA"
+            data-en="BTS AND KOREAN CULTURE">
+            BTS Y LA CULTURA COREANA
+        </h2>
+
+        <p
+            class="subtitulo"
+            data-es="Hallyu"
+            data-en="Hallyu">
+            Hallyu
+        </p>
+
+        <div class="tarjetas">
+
+            <!-- TARJETA 1 -->
+            <div class="card">
+                <h3>Idioma</h3>
+                <img src="imagenes/valores.jpg" alt="Mensajes positivos en canciones de BTS">
+
+                <p
+                    data-es="Las canciones de BTS transmiten mensajes positivos a través de sus letras."
+                    data-en="BTS songs convey positive messages through their lyrics.">
+                    Las canciones de BTS transmiten mensajes positivos a través de sus letras.
+                </p>
+
+                <div class="extra">
+                    <p
+                        data-es="Muchas de sus canciones hablan sobre el amor propio, la superación personal y la importancia de aceptarse a uno mismo, lo que ha impactado profundamente a millones de fans alrededor del mundo."
+                        data-en="Many of their songs talk about self-love, personal growth, and the importance of accepting oneself, which has deeply impacted millions of fans around the world.">
+                        Muchas de sus canciones hablan sobre el amor propio,
+                        la superación personal y la importancia de aceptarse
+                        a uno mismo, lo que ha impactado profundamente
+                        a millones de fans alrededor del mundo.
+                    </p>
+                </div>
+
+                <button class="boton" onclick="toggleTexto(this)">Leer más</button>
+            </div>
+
+            <!-- TARJETA 2 -->
+            <div class="card">
+                <h3>Moda</h3>
+                <img src="imagenes/moda.jpg" alt="Hanbok tradicional coreano">
+
+                <p
+                    data-es="La cultura coreana también se refleja en su vestimenta tradicional."
+                    data-en="Korean culture is also reflected in its traditional clothing.">
+                    La cultura coreana también se refleja en su vestimenta tradicional.
+                </p>
+
+                <div class="extra">
+                    <p
+                        data-es="Una de las prendas más representativas de Corea es el Hanbok, traje tradicional que forma parte importante de la historia y la identidad cultural del país."
+                        data-en="One of Korea's most representative garments is the Hanbok, a traditional outfit that is an important part of the country's history and cultural identity.">
+                        Una de las prendas más representativas de Corea es el Hanbok,
+                        traje tradicional que forma parte importante de la historia
+                        y la identidad cultural del país.
+                    </p>
+                </div>
+
+                <button class="boton" onclick="toggleTexto(this)">Leer más</button>
+            </div>
+
+            <!-- TARJETA 3 -->
+            <div class="card">
+
+                <h3
+                    data-es="Valores"
+                    data-en="Values">
+                    Valores
+                </h3>
+
+                <img src="imagenes/valores.jpg" alt="Valores promovidos por BTS">
+
+                <p
+                    data-es="BTS ha promovido valores como el respeto, la inclusión y el amor propio."
+                    data-en="BTS has promoted values such as respect, inclusion, and self-love.">
+                    BTS ha promovido valores como el respeto, la inclusión y el amor propio.
+                </p>
+
+                <div class="extra">
+                    <p
+                        data-es="El grupo participó en la Asamblea General de la ONU y colaboró con UNICEF en la campaña Love Myself."
+                        data-en="The group participated in the United Nations General Assembly and collaborated with UNICEF on the Love Myself campaign.">
+                        El grupo participó en la Asamblea General de la ONU y
+                        colaboró con UNICEF en la campaña Love Myself.
+                    </p>
+                </div>
+
+                <button class="boton" onclick="toggleTexto(this)">Leer más</button>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ============================= -->
+<!-- IMPACTO GLOBAL -->
+<!-- ============================= -->
+
+<section id="impacto" class="impacto animado">
+
+    <div class="contenedor-impacto">
+
+        <h2
+            data-es="IMPACTO GLOBAL"
+            data-en="GLOBAL IMPACT">
+            IMPACTO GLOBAL
+        </h2>
+
+        <div class="imagen-impacto">
+            <img src="imagenes/impacto.jpg" alt="Impacto global de BTS">
+        </div>
+
+        <!-- CONTENIDO -->
+        <div class="contenido-impacto" id="contenidoImpacto">
+
+            <div class="info-impacto">
+
+                <!-- TEXTO -->
+                <div class="texto-impacto">
+
+                    <h3
+                        data-es="La música trasciende barreras del idioma"
+                        data-en="Music Transcends Language Barriers">
+                        La música trasciende barreras del idioma
+                    </h3>
+
+                 <p
+                     data-es="Aunque muchas de sus canciones están en coreano, BTS ha logrado conectar con millones de personas en todo el mundo. Su música transmite emociones, historias personales y mensajes que cualquier persona puede comprender sin importar el idioma."
+
+                     data-en="Although many of their songs are in Korean, BTS has managed to connect with millions of people around the world. Their music conveys emotions, personal stories, and messages that anyone can understand regardless of language.">
+
+                    Aunque muchas de sus canciones están en coreano, BTS ha logrado conectar con millones de personas en todo el mundo. Su música transmite emociones, historias personales y mensajes que cualquier persona puede comprender sin importar el idioma.
+
+                </p>
+
+                <p
+                   data-es="Este fenómeno demuestra cómo la música puede unir culturas y personas, haciendo que fans de diferentes países se identifiquen con sus letras y con los valores que el grupo promueve."
+
+                   data-en="This phenomenon demonstrates how music can bring cultures and people together, allowing fans from different countries to identify with their lyrics and the values promoted by the group.">
+
+                   Este fenómeno demuestra cómo la música puede unir culturas y personas, haciendo que fans de diferentes países se identifiquen con sus letras y con los valores que el grupo promueve.
+
+                </p>
+
+                </div>
+
+                <!-- CAJA DERECHA -->
+                <div class="datos-impacto">
+
+                    <h4>Datos</h4>
+
+                    <p
+                      data-es="BTS ha alcanzado récords históricos en plataformas digitales, superando miles de millones de reproducciones en streaming y posicionándose en los primeros lugares de listas musicales internacionales."
+
+                     data-en="BTS has achieved historic records on digital platforms, surpassing billions of streaming plays and reaching the top positions on international music charts.">
+
+                     BTS ha alcanzado récords históricos en plataformas digitales, superando miles de millones de reproducciones en streaming y posicionándose en los primeros lugares de listas musicales internacionales.
+
+                    </p>
+
+                    <p
+                        data-es="El grupo también ha realizado giras mundiales con estadios completamente llenos, demostrando el enorme alcance global de la cultura coreana a través de la música."
+
+                        data-en="The group has also held world tours with completely sold-out stadiums, demonstrating the enormous global reach of Korean culture through music.">
+
+                        El grupo también ha realizado giras mundiales con estadios completamente llenos, demostrando el enorme alcance global de la cultura coreana a través de la música.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- BOTONES FUERA DEL CONTENIDO -->
+<div class="botones-impacto">
+    <button id="btnImpacto" onclick="toggleImpacto()">
+        Leer más
+    </button>
+
+    <a href="#inicio" class="volver">
+        Volver al inicio
+    </a>
+</div>
+
+    </div>
+
+</section>
+
+
+<!-- ============================= -->
+<!-- TURISMO CULTURAL -->
+<!-- ============================= -->
+
+<section id="turismo" class="turismo animado">
+
+    <div class="contenedor-turismo">
+
+        <h2
+            data-es="TURISMO CULTURAL"
+            data-en="CULTURAL TOURISM">
+            TURISMO CULTURAL
+        </h2>
+
+        <div class="imagen-turismo">
+            <img src="imagenes/turismo.jpg" alt="Turismo cultural">
+        </div>
+
+        <div class="contenido-turismo">
+
+            <!-- TEXTO -->
+            <div class="texto-turismo">
+
+               <p
+                 data-es="BTS ha generado un gran interés turístico en Corea del Sur. Muchos fans viajan al país para conocer lugares relacionados con la historia del grupo, sus grabaciones y espacios que han aparecido en su contenido. Algunos de los sitios más visitados por los fans incluyen: Busan, ciudad natal de Jimin y Jungkook; HYBE Insight Museum en Seúl, museo dedicado a la música y a los artistas de la compañía; Café Hyuga en Daegu, lugar que pertenecía a la familia de V; paradas del metro de Seúl decoradas por fans, especialmente en fechas de cumpleaños de los miembros; y locaciones de videos musicales, como playas, parques y edificios donde BTS ha grabado contenido. Estos lugares se han convertido en destinos populares para los fans que desean conocer más de cerca la cultura coreana y los espacios que forman parte de la historia del grupo."
+
+                data-en="BTS has generated great tourist interest in South Korea. Many fans travel to the country to visit places related to the group's history, recordings, and locations featured in their content. Some of the most visited places by fans include: Busan, hometown of Jimin and Jungkook; HYBE Insight Museum in Seoul, a museum dedicated to music and the company's artists; Café Hyuga in Daegu, a place once owned by V's family; Seoul subway stations decorated by fans, especially during members' birthdays; and music video locations such as beaches, parks, and buildings where BTS filmed content. These places have become popular destinations for fans who want to experience Korean culture more closely and visit locations connected to the group's history.">
+
+                BTS ha generado un gran interés turístico en Corea del Sur. Muchos fans viajan al país para conocer lugares relacionados con la historia del grupo, sus grabaciones y espacios que han aparecido en su contenido...
+
+             </p>
+
+            </div>
+
+            <!-- CAJA -->
+            <div class="datos-turismo">
+
+             <p
+               data-es="Corea del Sur se ha convertido en un destino turístico muy atractivo gracias a la expansión global de su cultura. Muchos visitantes llegan interesados en conocer los lugares históricos, la gastronomía y los escenarios que aparecen en producciones coreanas. El turismo cultural permite vivir experiencias auténticas como vestir hanbok, recorrer palacios tradicionales y explorar barrios históricos. Además, el auge del K-pop y los dramas coreanos ha incrementado significativamente el número de viajeros internacionales interesados en la cultura coreana."
+
+              data-en="South Korea has become a highly attractive tourist destination thanks to the global expansion of its culture. Many visitors arrive interested in discovering historical sites, gastronomy, and locations featured in Korean productions. Cultural tourism allows people to enjoy authentic experiences such as wearing hanbok, visiting traditional palaces, and exploring historic neighborhoods. In addition, the rise of K-pop and Korean dramas has significantly increased the number of international travelers interested in Korean culture.">
+
+              Corea del Sur se ha convertido en un destino turístico muy atractivo gracias a la expansión global de su cultura. Muchos visitantes llegan interesados en conocer los lugares históricos, la gastronomía y los escenarios que aparecen en producciones coreanas. El turismo cultural permite vivir experiencias auténticas como vestir hanbok, recorrer palacios tradicionales y explorar barrios históricos. Además, el auge del K-pop y los dramas coreanos ha incrementado significativamente el número de viajeros internacionales interesados en la cultura coreana.
+
+            </p>
+
+            </div>
+
+        </div>
+
+        <!-- BOTÓN -->
+        <div class="boton-turismo">
+            <a href="#inicio">Inicio</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- SOBRE BTS -->
+<section class="sobre-bts animado" id="sobre">
+
+    <div class="contenedor-bts">
+
+        <div class="sobre-img">
+            <img src="imagenes/biti.jpg" alt="Integrantes del grupo BTS">
+        </div>
+
+        <div class="texto-bts">
+
+            <h2
+                data-es="SOBRE BTS"
+                data-en="ABOUT BTS">
+                SOBRE BTS
+            </h2>
+
+            <p
+                data-es="BTS es una de las agrupaciones de K-Pop más influyentes del mundo. Su impacto no solo se limita a la música, también ha impulsado el turismo, la cultura coreana y la economía creativa de Corea del Sur."
+                data-en="BTS is one of the most influential K-pop groups in the world. Their impact is not limited to music; they have also boosted tourism, Korean culture, and South Korea's creative economy.">
+                BTS es una de las agrupaciones de K-Pop más influyentes del mundo.
+                Su impacto no solo se limita a la música, también ha impulsado el turismo,
+                la cultura coreana y la economía creativa de Corea del Sur.
+            </p>
+
+            <p
+                id="texto-extra"
+                data-es="Gracias a su popularidad, muchos lugares relacionados con el grupo se han convertido en destinos turísticos visitados por fans de todo el mundo. Estos sitios incluyen locaciones de videos musicales, cafés temáticos y murales dedicados al grupo."
+                data-en="Thanks to their popularity, many places related to the group have become tourist destinations visited by fans from all over the world. These sites include music video locations, themed cafés, and murals dedicated to the group.">
+                Gracias a su popularidad, muchos lugares relacionados con el grupo
+                se han convertido en destinos turísticos visitados por fans de todo
+                el mundo. Estos sitios incluyen locaciones de videos musicales,
+                cafés temáticos y murales dedicados al grupo.
+            </p>
+
+            <div class="botones">
+                <button
+                    onclick="mostrarTexto()"
+                    data-es="Leer más"
+                    data-en="Read More">
+                    Leer más
+                </button>
+
+                <a href="#inicio">
+                    <button
+                        type="button"
+                        data-es="Inicio"
+                        data-en="Home">
+                        Inicio
+                    </button>
+                </a>
+            </div>
+
+            <!-- SECCION FENOMENO CULTURAL -->
+            <div class="fenomeno animado" id="final">
+
+                <h2
+                    data-es="BTS como fenómeno cultural"
+                    data-en="BTS as a Cultural Phenomenon">
+                    BTS como fenómeno cultural
+                </h2>
+
+                <p
+                    data-es="BTS no solo transformó la música global, sino que también influyó en la cultura, el turismo y el aprendizaje del idioma coreano."
+                    data-en="BTS not only transformed global music, but also influenced culture, tourism, and the learning of the Korean language.">
+                    BTS no solo transformó la música global, sino que también influyó
+                    en la cultura, el turismo y el aprendizaje del idioma coreano.
+                </p>
+
+                <div class="grid-fenomeno">
+
+                    <div class="item">
+                        <h3
+                            data-es="Embajadores culturales"
+                            data-en="Cultural Ambassadors">
+                            Embajadores culturales
+                        </h3>
+
+                        <p
+                            data-es="BTS se convirtió en un símbolo global de la cultura coreana."
+                            data-en="BTS became a global symbol of Korean culture.">
+                            BTS se convirtió en un símbolo global de la cultura coreana.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <h3
+                            data-es="Impacto en turismo"
+                            data-en="Impact on Tourism">
+                            Impacto en turismo
+                        </h3>
+
+                        <p
+                            data-es="Muchos fans visitan Corea del Sur inspirados por BTS."
+                            data-en="Many fans visit South Korea inspired by BTS.">
+                            Muchos fans visitan Corea del Sur inspirados por BTS.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <h3
+                            data-es="Influencia en el idioma coreano"
+                            data-en="Influence on the Korean Language">
+                            Influencia en el idioma coreano
+                        </h3>
+
+                        <p
+                            data-es="El interés por aprender coreano aumentó gracias al grupo."
+                            data-en="Interest in learning Korean increased thanks to the group.">
+                            El interés por aprender coreano aumentó gracias al grupo.
+                        </p>
+                    </div>
+
+                    <div class="item">
+                        <h3
+                            data-es="Discurso en la ONU"
+                            data-en="Speech at the United Nations">
+                            Discurso en la ONU
+                        </h3>
+
+                        <p
+                            data-es="BTS promovió campañas con UNICEF y participó en la ONU."
+                            data-en="BTS promoted campaigns with UNICEF and participated in the United Nations.">
+                            BTS promovió campañas con UNICEF y participó en la ONU.
+                        </p>
+                    </div>
+
+    </div>
+
+</div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function mostrarTexto(){
+    var texto = document.getElementById("texto-extra");
+
+    if(texto.style.display === "none" || texto.style.display === ""){
+        texto.style.display = "block";
+    }else{
+        texto.style.display = "none";
+    }
+}
+</script>
+
+</main>
+
+<footer class="footer">
+    <div class="footer-contenido">
+        <h3>BTS y su impacto cultural</h3>
+        <p>
+            Sitio web informativo sobre la influencia global de BTS.
+        </p>
+        <button onclick="window.scrollTo({top:0, behavior:'smooth'})" class="btn-footer">
+            Volver al inicio
+        </button>
+        <p class="copy">
+            © 2026 Proyecto académico | Cultura Coreana
+        </p>
+    </div>
+</footer>
+
+<script>
+function toggleTexto(boton){
+    let card = boton.parentElement;
+    let extra = card.querySelector(".extra");
+
+    if(extra.style.display === "block"){
+        extra.style.display = "none";
+        boton.textContent = "Leer más";
+    }else{
+        extra.style.display = "block";
+        boton.textContent = "Leer menos";
+    }
+}
+
+function toggleImpacto(){
+
+    let contenido = document.getElementById("contenidoImpacto");
+    let boton = document.getElementById("btnImpacto");
+
+    if(contenido.style.display === "none" || contenido.style.display === ""){
+
+        contenido.style.display = "block";
+        boton.textContent = "Leer menos";
+
+    } else {
+
+        contenido.style.display = "none";
+        boton.textContent = "Leer más";
+
+    }
+
+}
+</script>
+
+<script>
+
+let slideIndex = 0;
+
+const slides = document.querySelectorAll(".slide");
+
+function mostrarSlide(index){
+
+slides.forEach(slide => {
+slide.classList.remove("active");
+});
+
+slides[index].classList.add("active");
+
+}
+
+function cambiarSlide(direccion){
+
+slideIndex += direccion;
+
+if(slideIndex >= slides.length){
+slideIndex = 0;
+}
+
+if(slideIndex < 0){
+slideIndex = slides.length - 1;
+}
+
+mostrarSlide(slideIndex);
+
+}
+
+
+/* AUTOMATICO */
+
+setInterval(() => {
+
+slideIndex++;
+
+if(slideIndex >= slides.length){
+slideIndex = 0;
+}
+
+mostrarSlide(slideIndex);
+
+},3000);
+
+</script>
+
+<!-- ============================= -->
+<!-- JAVASCRIPT MENSAJE DINÁMICO -->
+<!-- ============================= -->
+
+<script>
+
+let hora = new Date().getHours();
+
+let saludo = document.getElementById("saludo");
+
+
+/* MAÑANA */
+
+if(hora < 12){
+
+    saludo.textContent = "🌞 Buenos días ARMY";
+
+}
+
+
+/* TARDE */
+
+else if(hora < 18){
+
+    saludo.textContent = "🌤 Buenas tardes ARMY";
+
+}
+
+
+/* NOCHE */
+
+else{
+
+    saludo.textContent = "🌙 Buenas noches ARMY";
+
+}
+
+</script>
+
+<!-- ============================= -->
+<!-- MENU RESPONSIVE -->
+<!-- ============================= -->
+
+<script>
+
+    function toggleMenu(){
+
+        const nav = document.querySelector("nav");
+
+        nav.classList.toggle("active");
+
+    }
+
+</script>
+
+
+
+<!-- ============================= -->
+<!-- ANIMACION SCROLL -->
+<!-- ============================= -->
+
+<script>
+
+    const elementos = document.querySelectorAll(".animado");
+
+
+    function mostrarScroll(){
+
+        const trigger = window.innerHeight * 0.85;
+
+
+        elementos.forEach(elemento => {
+
+            const top = elemento.getBoundingClientRect().top;
+
+
+            if(top < trigger){
+
+                elemento.classList.add("mostrar");
+
+            }
+
+        });
+
+    }
+
+
+    window.addEventListener("scroll", mostrarScroll);
+
+
+    mostrarScroll();
+
+</script>
+
+<script>
+const selectorIdioma = document.getElementById("idioma");
+
+selectorIdioma.addEventListener("change", function() {
+    const idioma = this.value;
+
+    document.querySelectorAll("[data-es]").forEach(elemento => {
+        elemento.textContent = elemento.getAttribute("data-" + idioma);
+    });
+});
+</script>
+
+</body>
+</html>

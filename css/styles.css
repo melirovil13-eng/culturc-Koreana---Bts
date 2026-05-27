@@ -1,0 +1,773 @@
+/* ============================= */
+/* RESET BÁSICO */
+/* ============================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Roboto', sans-serif;
+    color:#ffffff;
+    background-color:rgb(95, 10, 174);
+}
+
+
+/* ============================= */
+/* ACCESIBILIDAD */
+/* ============================= */
+
+.skip-link{
+    position:absolute;
+    left:-999px;
+}
+
+.skip-link:focus{
+    left:10px;
+    top:10px;
+    background:#000;
+    color:#fff;
+    padding:8px;
+    z-index:1000;
+}
+
+.sr-only{
+    position:absolute;
+    width:1px;
+    height:1px;
+    overflow:hidden;
+    clip:rect(0,0,0,0);
+}
+
+
+/* ============================= */
+/* HEADER */
+/* ============================= */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+    background:linear-gradient(90deg,#080a16,#0b0e18);
+}
+
+header nav ul{
+    list-style:none;
+    display:flex;
+}
+
+header nav ul li{
+    margin-left:25px;
+    position:relative;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-weight:500;
+}
+
+header nav ul li::after{
+    content:"";
+    position:absolute;
+    width:0;
+    height:2px;
+    background:white;
+    left:0;
+    bottom:-5px;
+    transition:0.3s;
+}
+
+header nav ul li:hover::after{
+    width:100%;
+}
+
+/* ============================= */
+/* MENU RESPONSIVE */
+/* ============================= */
+
+.menu-icon{
+display:none;
+font-size:30px;
+cursor:pointer;
+color:white;
+}
+
+
+/* CELULAR */
+
+@media(max-width:768px){
+
+.menu-icon{
+display:block;
+}
+
+nav{
+display:none;
+width:100%;
+margin-top:20px;
+}
+
+nav.active{
+display:block;
+}
+
+nav ul{
+flex-direction:column;
+gap:20px;
+text-align:center;
+}
+
+}
+
+/* ============================= */
+/* TIPOGRAFÍA */
+/* ============================= */
+
+h1{
+    color:#1e165d;
+}
+
+h2,h3{
+    color:#000;
+}
+
+a{
+    text-decoration:none;
+    color:darkred;
+}
+
+
+/* ============================= */
+/* SECCIÓN INICIO */
+/* ============================= */
+
+.contenido{
+    background:white;
+    width:80%;
+    margin:50px auto;
+    padding:40px;
+}
+
+.contenido .contenedor{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:40px;
+}
+
+.texto{
+    flex:1;
+}
+
+.imagen{
+    flex:1;
+}
+
+.imagen img{
+    width:100%;
+    max-width:400px;
+    border-radius:12px;
+}
+
+
+/* ============================= */
+/* BOTONES GENERALES */
+/* ============================= */
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    background-color:#1e165d;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background-color:#4c6ef5;
+}
+
+.boton{
+    display:inline-block;
+    margin-top:25px;
+    padding:10px 25px;
+    background-color:#1e165d;
+    color:white;
+    border-radius:5px;
+}
+
+.boton:hover{
+    background-color:#4c6ef5;
+}
+
+
+/* ============================= */
+/* QUIÉNES SON BTS */
+/* ============================= */
+
+.contenido2{
+    background:white;
+    width:80%;
+    margin:auto;
+    padding:40px;
+    text-align:center;
+}
+
+.contenido2 h2{
+    font-size:30px;
+    color:#1e165d;
+    margin-bottom:20px;
+}
+
+.contenido2 h3{
+    max-width:800px;
+    margin:auto;
+    line-height:1.6;
+    font-size:20px;
+    color:#070707;
+}
+
+.imagen2 img{
+    margin-top:30px;
+    width:400px;
+    border-radius:10px;
+}
+
+
+/* ============================= */
+/* CULTURA */
+/* ============================= */
+
+.cultura{
+    display:flex;
+    justify-content:center;
+    padding:60px 20px;
+}
+
+.contenedor-cultura{
+    background:white;
+    max-width:1100px;
+    width:100%;
+    padding:40px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.subtitulo{
+    color:#666;
+    margin-bottom:40px;
+}
+
+.tarjetas{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-top:40px;
+}
+
+.card{
+    width:300px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card img{
+    width:100%;
+    height:160px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:14px;
+    color:#444;
+}
+
+.extra{
+    display:none;
+    margin-top:10px;
+}
+
+
+/* ============================= */
+/* IMPACTO GLOBAL */
+/* ============================= */
+
+.impacto{
+    display:flex;
+    justify-content:center;
+    padding:60px 20px;
+}
+
+.contenedor-impacto{
+    background:white;
+    max-width:1100px;
+    width:100%;
+    padding:40px;
+    border-radius:12px;
+    box-sizing:border-box;
+}
+
+.contenedor-impacto h2{
+    text-align:center;
+    color:#0a0e9a;
+    margin-bottom:30px;
+}
+
+.imagen-impacto img{
+    width:100%;
+    border-radius:10px;
+    margin-bottom:30px;
+    display:block;
+}
+
+/* CONTENIDO */
+
+.contenido-impacto{
+    display:none;
+}
+
+.contenido-impacto.activo{
+    display:block;
+}
+
+/* TEXTO + CAJA */
+
+.info-impacto{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+}
+
+/* TEXTO */
+
+.texto-impacto{
+    flex:2;
+}
+
+.texto-impacto h3{
+    margin-bottom:10px;
+}
+
+.texto-impacto p{
+    color:#444;
+    font-size:14px;
+    line-height:1.6;
+    margin-bottom:10px;
+}
+
+/* CAJA DERECHA */
+
+.datos-impacto{
+    flex:1;
+    border:2px solid #000;
+    padding:20px;
+    background:#8b3a3a;
+    color:white;
+    border-radius:8px;
+}
+
+.datos-impacto h4{
+    margin-bottom:10px;
+    color:white;
+}
+
+/* BOTONES */
+
+.botones-impacto{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:15px;
+}
+
+.botones-impacto button,
+.volver{
+    background:#2b2e83;
+    color:white;
+    padding:10px 18px;
+    border:none;
+    border-radius:6px;
+    text-decoration:none;
+    font-size:14px;
+    cursor:pointer;
+}
+
+/* ============================= */
+/* TURISMO */
+/* ============================= */
+
+.turismo{
+    display:flex;
+    justify-content:center;
+    padding:60px 20px;
+}
+
+.contenedor-turismo{
+    background:white;
+    max-width:1100px;
+    width:100%;
+    padding:40px;
+    border-radius:12px;
+    box-sizing:border-box;
+}
+
+.contenedor-turismo h2{
+    margin-bottom:30px;
+}
+
+.imagen-turismo img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:30px;
+    display:block;
+}
+
+.contenido-turismo{
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+}
+
+.texto-turismo,
+.datos-turismo{
+    flex:1;
+    font-size:14px;
+    color:#444;
+    line-height:1.6;
+}
+
+.datos-turismo{
+    border:2px solid #ccc;
+    padding:20px;
+    border-radius:8px;
+}
+
+/* BOTÓN */
+
+.boton-turismo{
+    margin-top:30px;
+    text-align:center;
+}
+
+.boton-turismo a{
+    background:#2b2e83;
+    color:white;
+    padding:10px 18px;
+    border-radius:6px;
+    text-decoration:none;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media(max-width:768px){
+
+    .info-impacto,
+    .contenido-turismo{
+        flex-direction:column;
+    }
+
+    .botones-impacto{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
+
+/* ============================= */
+/* SOBRE BTS */
+/* ============================= */
+
+.sobre-bts{
+    padding:60px;
+    background:#900000;
+}
+
+.contenedor-bts{
+    display:flex;
+    align-items:center;
+    gap:40px;
+}
+
+.sobre-img img{
+    width:350px;
+}
+
+#texto-extra{
+    display:none;
+}
+
+.botones{
+    margin-top:20px;
+}
+
+.botones button:first-child{
+    background:#000;
+}
+
+.botones button:last-child{
+    background:rgb(17,0,65);
+}
+
+/* ============================= */
+/* FENOMENO CULTURAL */
+/* ============================= */
+
+.fenomeno{
+background:#f5f5f5;
+padding:50px;
+border-radius:12px;
+margin-top:50px;
+text-align:center;
+}
+
+.fenomeno h2{
+font-size:35px;
+margin-bottom:20px;
+color:#2b2e83;
+}
+
+.fenomeno p{
+color:#444;
+margin-bottom:30px;
+}
+
+
+/* GRID */
+
+.grid-fenomeno{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+margin-top:30px;
+}
+
+
+/* ITEMS */
+
+.item{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:left;
+}
+
+.item h3{
+color:#2b2e83;
+margin-bottom:10px;
+}
+
+/* ============================= */
+/* FENÓMENO CULTURAL */
+/* ============================= */
+
+.fenomeno-cultural{
+    padding:80px 10%;
+    background:#f5f5f5;
+    text-align:center;
+}
+
+.grid-fenomeno{
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:40px;
+    margin-top:30px;
+}
+
+.item{
+    text-align:left;
+}
+
+.icono{
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+.footer{
+    background:#1f1f1f;
+    color:white;
+    padding:40px 10%;
+    text-align:center;
+}
+
+.footer p{
+    color:#ccc;
+    font-size:14px;
+    max-width:600px;
+    margin:10px auto;
+}
+
+.btn-footer{
+    margin-top:15px;
+    padding:8px 20px;
+    border:none;
+    background:#2b2e83;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.btn-footer:hover{
+    background:#4044b5;
+}
+
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media (max-width:768px){
+
+    .contenido .contenedor,
+    .contenido-impacto,
+    .contenido-turismo,
+    .contenedor-bts{
+        flex-direction:column;
+    }
+
+    .grid-fenomeno{
+        grid-template-columns:1fr;
+    }
+
+}
+
+/* ============================= */
+/* SLIDER BTS */
+/* ============================= */
+
+.slider-section{
+padding:60px 20px;
+text-align:center;
+}
+
+.slider-section h2{
+margin-bottom:30px;
+color:#eeeeee;
+font-size:35px;
+}
+
+.slider{
+position:relative;
+max-width:900px;
+margin:auto;
+overflow:hidden;
+border-radius:15px;
+}
+
+.slides{
+position:relative;
+}
+
+.slide{
+width:100%;
+display:none;
+height:500px;
+object-fit:cover;
+border-radius:15px;
+}
+
+.slide.active{
+display:block;
+}
+
+
+/* BOTONES */
+
+.prev,
+.next{
+position:absolute;
+top:50%;
+transform:translateY(-50%);
+background:rgba(0,0,0,0.5);
+color:white;
+border:none;
+padding:15px;
+cursor:pointer;
+font-size:25px;
+border-radius:50%;
+z-index:10;
+}
+
+.prev{
+left:20px;
+}
+
+.next{
+right:20px;
+}
+
+/* ============================= */
+/* MENSAJE DINAMICO */
+/* ============================= */
+
+.mensaje-bienvenida{
+    text-align:center;
+    padding:40px 20px;
+    background:#f5f5f5;
+}
+
+
+/* TÍTULO */
+
+.mensaje-bienvenida h2{
+    font-size:35px;
+    color:#2b2e83;
+    margin-bottom:10px;
+}
+
+
+/* TEXTO */
+
+.mensaje-bienvenida p{
+    color:#555;
+    font-size:18px;
+}
+
+/* ============================= */
+/* ANIMACIONES SCROLL */
+/* ============================= */
+
+.animado{
+    opacity:0;
+    transform:translateY(50px);
+    transition:all 1s ease;
+}
+
+
+/* CUANDO APARECE */
+
+.mostrar{
+    opacity:1;
+    transform:translateY(0);
+}
+
